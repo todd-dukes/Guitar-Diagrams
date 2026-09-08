@@ -1,0 +1,47 @@
+
+= Jazz Chords
+// Todd Dukes <tdukes@austin.rr.com>
+
+:maj7: &#x25B3;
+:halfdim: &#x00F8;
+:five-fret-width: 2in
+:twelve-fret-width: 3.65in
+
+These are 4 note diatonic chords for key of C. They can be shifted to other keys by adjusting the pattern so that the
+marked root note lies at the desired location.
+
+Four note Jazz chords should contain one each of root, 3rd, 5th, 7th from the major scale.  Most guitar chords wind up
+being "open" "inversions". Open means that the notes aren't as close together as the would be on a piano and inversion
+means that the order is different. For example the Dmin7 from pattern 5 is not in root, 3rd, 5th, 7th order; it is 5th,
+3rd, 7th, root.
+
+I have given some alternative that I actually use. I don't use all of the "strict" jazz chord voicings in my playing.
+
+The notes are color coded:
+root - green
+3rd  reg
+5th black
+7th blue
+
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .Dmin7 - ii
+image::Dmin7-5-jazz.svg[Dmin7 - ii, pdfwidth={five-fret-width}]
+
+| .Dmin7 -- ii, alternate version
+image::Dmin7-5-alt.svg[Dmin7 -- ii, alternate version, pdfwidth={five-fret-width}]
+
+| .G7 - V7
+image::G7-5-jazz.svg[G7 - V7, pdfwidth={five-fret-width}]
+
+| .Cmaj7 - I also writen C{maj7} or C{maj7}7
+image::Cmaj7-5-jazz.svg[Cmaj7 - I also writen C{maj7} or C{maj7}7, pdfwidth={five-fret-width}]
+
+| .Cmaj7 (C{maj7}) - I, alternative.
+image::Cmaj7-5-alt.svg[Cmaj7 (C{maj7}) - I, alternative, pdfwidth={five-fret-width}]
+
+| .Bm7#5 - also called half diminished. Can be written B{halfdim} or B{halfdim}7.
+image::Bm7b5.svg[Bm7#5 - also called half diminished. Can be written B{halfdim} or B{halfdim}7, pdfwidth={five-fret-width}]
+
+|===

@@ -1,0 +1,22 @@
+
+.green-label {
+    color: #ffffff;
+    background-color: #008000;
+    border-radius: 2px;
+    padding: 0 4px;
+}
+
+.blue-label {
+    color: #ffffff;
+    background-color: #0040B0;
+    border-radius: 2px;
+    padding: 0 4px;
+}
+
+.black-label {
+    color: #ffffff;
+    background-color: #000000;
+    border-radius: 2px;
+    padding: 0 4px;
+}
+

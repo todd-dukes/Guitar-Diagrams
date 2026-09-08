@@ -1,0 +1,26 @@
+extends: default-with-font-fallbacks
+
+role:
+  green-label:
+    font-color: #ffffff
+    background-color: #008000
+    border-radius: 2
+    border-width: 0
+    border-offset: 0
+
+role:
+  bluek-label:
+    font-color: #ffffff
+    background-color: #0040B0
+    border-radius: 2
+    border-width: 0
+    border-offset: 0
+
+role:
+  black-label:
+    font-color: #ffffff
+    background-color: #000000
+    border-radius: 2
+    border-width: 0
+    border-offset: 0
+

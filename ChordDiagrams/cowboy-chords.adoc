@@ -1,0 +1,48 @@
+= Cowboy Chords
+// Todd Dukes <tdukes@austin.rr.com>
+
+:five-fret-width: 2in
+:twelve-fret-width: 3.65in
+
+These are the open chord voicings for basic triads. They are in the order CAGED. There is a popular guitar method that
+is named after this pattern CAGED. Most more compilcated chord shapes can be traced back to one of these basic patterns.
+
+.Major Cowboy Chords
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .C chord
+image::C-cowboy.svg[C chord,pdfwidth={five-fret-width}]
+
+| .A chord
+image::A-cowboy.svg[A chord,pdfwidth={five-fret-width}]
+
+| .G chord
+image::G-cowboy.svg[G chord,pdfwidth={five-fret-width}]
+
+| .E chord
+image::E-cowboy.svg[E chord,pdfwidth={five-fret-width}]
+
+| .D chord
+image::D-cowboy.svg[D chord,pdfwidth={five-fret-width}]
+
+|
+|===
+
+.Minor Cowboy Chords
+
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .Am chord
+image::Am-cowboy.svg[Am chord,pdfwidth={five-fret-width}]
+
+| .Dm chord
+image::Dm-cowboy.svg[Dm chord,pdfwidth={five-fret-width}]
+
+| .Em chord
+image::Em-cowboy.svg[Em chord,pdfwidth={five-fret-width}]
+
+|
+|===
+
