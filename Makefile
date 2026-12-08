@@ -1,17 +1,19 @@
-# Define the subdirectories
-SUBDIRS := C-fretboard-diagrams ChordDiagrams
+TOP := guitar-diagrams
+TOP_ALL := $(TOP).html $(TOP).pdf
 
-# Declare targets as PHONY to ensure they always run
-.PHONY: all clean $(SUBDIRS)
+.PHONY: all clean top
 
-# Default target: build all subdirectories
-all: $(SUBDIRS)
+all: top
 
-# Clean target: clean all subdirectories
-clean: $(SUBDIRS)
+top: $(TOP_ALL)
 
-# Rule to recurse into each subdirectory
-# $(MAKECMDGOALS) passes the current target (e.g., 'all' or 'clean') to the sub-make
-$(SUBDIRS):
-	$(MAKE) -C $@ $(MAKECMDGOALS)
+TOP_DEPS := $(TOP).adoc
 
+$(TOP).html: $(TOP_DEPS)
+	asciidoctor -o $@ $<
+
+$(TOP).pdf: $(TOP_DEPS)
+	asciidoctor -r asciidoctor-pdf -b pdf -o $@ $<
+
+clean:
+	rm -f $(TOP_ALL)

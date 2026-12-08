@@ -1,0 +1,399 @@
+= Guitar Diagrams
+Todd Dukes
+:doctype: book
+:toc: left
+:toclevels: 3
+:sectnums:
+:pdf-page-size: Letter
+:pdf-theme: default-with-font-fallbacks
+:icons: font
+:imagesdir: .
+
+A collection of guitar chord and fretboard reference diagrams.
+
+:five-fret-width: 2in
+:twelve-fret-width: 3.65in
+:maj7: &#x25B3;
+:halfdim: &#x00F8;
+
+== Chords
+
+=== Cowboy Chords
+// Todd Dukes <tdukes@austin.rr.com>
+
+These are the open chord voicings for basic triads. They are in the order CAGED. There is a popular guitar method that
+is named after this pattern CAGED. Most more complicated chord shapes can be traced back to one of these basic patterns.
+
+==== Major Cowboy Chords
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .C chord
+image::ChordDiagrams/C-cowboy.svg[C chord,pdfwidth={five-fret-width}]
+
+| .A chord
+image::ChordDiagrams/A-cowboy.svg[A chord,pdfwidth={five-fret-width}]
+
+| .G chord
+image::ChordDiagrams/G-cowboy.svg[G chord,pdfwidth={five-fret-width}]
+
+| .E chord
+image::ChordDiagrams/E-cowboy.svg[E chord,pdfwidth={five-fret-width}]
+
+| .D chord
+image::ChordDiagrams/D-cowboy.svg[D chord,pdfwidth={five-fret-width}]
+
+|
+
+|===
+
+==== Minor Cowboy Chords
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .Am chord
+image::ChordDiagrams/Am-cowboy.svg[Am chord,pdfwidth={five-fret-width}]
+
+| .Dm chord
+image::ChordDiagrams/Dm-cowboy.svg[Dm chord,pdfwidth={five-fret-width}]
+
+| .Em chord
+image::ChordDiagrams/Em-cowboy.svg[Em chord,pdfwidth={five-fret-width}]
+
+|===
+
+=== Barre and Power Chords
+
+For locating barre and power chords, it is beneficial to know the notes on strings 5 and 6.
+
+[cols="a", frame=none, grid=none]
+|===
+| .Notes for locating power chords
+image::ChordDiagrams/notes_on_5_and_6.svg[Notes for locating power chords,pdfwidth={twelve-fret-width}]
+|===
+
+The notes are color coded:
+root - green
+5th black
+
+==== Power Chords
+
+Here are common barred and power chords. Power chords only contain root and 5th and can be played with one of each or
+two roots. These are usually used with high gain. The 3rd of the chord doesn't always sound good in those scenarios, but
+the root and 5th together do.
+
+The notes are color coded:
+root - green
+5th black
+
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .G power chord. Striking the second root is optional
+image::ChordDiagrams/G-power.svg[G power chord. Striking the second root is optional,pdfwidth={five-fret-width}]
+
+| .C power chord. Striking the second root is optional
+image::ChordDiagrams/C-power.svg[C power chord. Striking the second root is optional,pdfwidth={five-fret-width}]
+
+|
+
+|===
+
+==== Barre Chords
+
+These are common forms of shiftable chord forms across all 6 strings. You may find using a subset of strings is most
+beneficial depending on circumstances.
+
+The triad notes are color coded. Other notes are shown in white.
+
+* root - green
+* 3rd  - red
+* 5th  - black
+
+===== Root on 6th String
+
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .F Barre Chord - sometimes this is called the E shape
+image::ChordDiagrams/F-barre.svg[F Barre Chord - sometimes this is called the E shape,pdfwidth={five-fret-width}]
+
+| .F minor Barre Chord
+image::ChordDiagrams/Fmin-barre.svg[F minor Barre Chord,pdfwidth={five-fret-width}]
+
+| .F7 Barre Chord
+image::ChordDiagrams/F7-barre.svg[F7 Barre Chord,pdfwidth={five-fret-width}]
+
+| .Fmaj7 Barre Chord - sometimes written F{maj7} or F{maj7}7 - This is really a Jazz chord
+image::ChordDiagrams/Fmaj7-barre.svg[Fmaj7 Barre Chord - sometimes written F{maj7} or F{maj7}7 - This is really a Jazz chord,pdfwidth={five-fret-width}]
+
+| .Fmin7 Barre Chord - sometimes noted F-7
+image::ChordDiagrams/Fmin7-barre.svg[Fmin7 Barre Chord - sometimes noted F-7,pdfwidth={five-fret-width}]
+
+| .Fsus4 Barre Chord
+image::ChordDiagrams/Fsus4-barre.svg[Fsus4 Barre Chord,pdfwidth={five-fret-width}]
+
+| .Faug7 Barre Chord - sometime written F+ - This is really a Jazz chord
+image::ChordDiagrams/Faug7-barre.svg[Faug7 Barre Chord - sometime written F+ - This is really a Jazz chord,pdfwidth={five-fret-width}]
+
+|
+
+|
+
+|===
+
+===== Root on 5th String
+
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .Csus4 Barre Chord
+image::ChordDiagrams/Csus4-barre.svg[Csus4 Barre Chord,pdfwidth={five-fret-width}]
+
+| .C Barre Chord - sometimes called the A shape
+image::ChordDiagrams/C-barre.svg[C Barre Chord - sometimes called the A shape,pdfwidth={five-fret-width}]
+
+| .Cm Barre Chord
+image::ChordDiagrams/Cmin-barre.svg[Cm Barre Chord,pdfwidth={five-fret-width}]
+
+| .C7 Barre Chord
+image::ChordDiagrams/C7-barre.svg[C7 Barre Chord,pdfwidth={five-fret-width}]
+
+| .Cmaj7 Barre Chord - sometimes seen as C{maj7}
+image::ChordDiagrams/Cmaj7-barre.svg[Cmaj7 Barre Chord - sometimes seen as C{maj7},pdfwidth={five-fret-width}]
+
+| .Cmin7 Barre Chord - sometimes written C- or C-7
+image::ChordDiagrams/Cmin7-barre.svg[Cmin7 Barre Chord - sometimes written C- or C-7,pdfwidth={five-fret-width}]
+
+| .Caug7 Barre Chord - sometimes written C+
+image::ChordDiagrams/Caug7-barre.svg[Caug7 Barre Chord - sometimes written C+,pdfwidth={five-fret-width}]
+
+|
+
+|
+
+|===
+
+==== A Few Useful Shapes
+
+[cols="a,a,a", frame=none, grid=none]
+|===
+
+| .Dsus4 alternate shape
+image::ChordDiagrams/Dsus4-alt.svg[Dsus4 alternate shape,pdfwidth={five-fret-width}]
+
+| .F chord with no 3rd. This can be played for F or Fm and has a different sound.
+image::ChordDiagrams/Fno3.svg[F chord with no 3rd. This can be played for F or Fm and has a different sound,pdfwidth={five-fret-width}]
+
+| .C chord with a high root on 1st string.
+image::ChordDiagrams/Chigh_root.svg[C chord with a high root on 1st string,pdfwidth={five-fret-width}]
+
+| .Open D chord/F# bass
+image::ChordDiagrams/DwithFis.svg[Open D chord/F# bass,pdfwidth={five-fret-width}]
+
+|
+
+|
+
+|===
+
+=== Jazz Chords
+
+These are 4 note diatonic chords for key of C. They can be shifted to other keys by adjusting the pattern so that the
+marked root note lies at the desired location.
+
+Four note Jazz chords should contain one each of root, 3rd, 5th, 7th from the major scale.  Most guitar chords wind up
+being "open" "inversions". Open means that the notes aren't as close together as the would be on a piano and inversion
+means that the order is different. For example the Dmin7 from pattern 5 is not in root, 3rd, 5th, 7th order; it is 5th,
+3rd, 7th, root.
+
+I have given some alternative that I actually use. I don't use all of the "strict" jazz chord voicings in my playing.
+
+The notes are color coded:
+root - green
+3rd  - red
+5th  - black
+7th blue
+
+[cols="a", frame=none, grid=none]
+|===
+
+| .Dmin7 - ii
+image::ChordDiagrams/Dmin7-5-jazz.svg[Dmin7 - ii,pdfwidth={five-fret-width}]
+
+| .Dmin7 -- ii, alternate version
+image::ChordDiagrams/Dmin7-5-alt.svg[Dmin7 -- ii, alternate version,pdfwidth={five-fret-width}]
+
+| .G7 - V7
+image::ChordDiagrams/G7-5-jazz.svg[G7 - V7,pdfwidth={five-fret-width}]
+
+| .Cmaj7 - I also written C{maj7} or C{maj7}7
+image::ChordDiagrams/Cmaj7-5-jazz.svg[Cmaj7 - I also written C{maj7} or C{maj7}7,pdfwidth={five-fret-width}]
+
+| .Cmaj7 (C{maj7}) - I, alternative.
+image::ChordDiagrams/Cmaj7-5-alt.svg[Cmaj7 (C{maj7}) - I, alternative.,pdfwidth={five-fret-width}]
+
+| .Bm7b5 - also called half diminished. Can be written B{halfdim} or Bm7{halfdim}. 
+image::ChordDiagrams/Bm7b5.svg[Bm7b5 - also called half diminished. Can be written B{halfdim} or Bm7{halfdim},pdfwidth={five-fret-width}]
+
+|
+
+|===
+
+== Scale Diagrams
+
+=== Notes on all Six Strings
+
+For reference; here are all the notes from nut to 12th fret for all six strings.
+
+[cols="a", frame=none, grid=none]
+|===
+| .All Notes
+image::C-fretboard-diagrams/all_notes.svg[All Notes,pdfwidth={twelve-fret-width}]
+|===
+
+=== C Scale Patterns
+
+The root note 'C' is highlighted in green. These patterns may be used for other keys by locating them with the C circle
+at the position of the root in the scale you are interested in.
+
+The scale positions are named by the degrees of the first note in the pattern.
+
+[cols="a", frame=none, grid=none]
+|===
+
+| .C major scale pattern 5.
+image::C-fretboard-diagrams/C-5.svg[C major scale pattern 5,pdfwidth={twelve-fret-width}]
+
+| .C major scale pattern 6.
+image::C-fretboard-diagrams/C-6.svg[C major scale pattern 6,pdfwidth={twelve-fret-width}]
+
+| .C major scale pattern 7
+image::C-fretboard-diagrams/C-7.svg[C major scale pattern 7,pdfwidth={twelve-fret-width}]
+
+| .C major scale pattern 2
+image::C-fretboard-diagrams/C-2.svg[C major scale pattern 2,pdfwidth={twelve-fret-width}]
+
+| .C major scale pattern 3
+image::C-fretboard-diagrams/C-3.svg[C major scale pattern 3,pdfwidth={twelve-fret-width}]
+
+|
+
+|===
+
+=== Key of C ii-V-I Arpeggio Patterns
+
+These are the ii, V, I arpeggios in each position. They are named after the scale pattern position they are in. The root
+of the arpeggio is highlighted in green. It is good to know which degree every note is, but most important to know the
+roots so you can locate the arpeggio on the fretboard more quickly.
+
+[cols="a", frame=none, grid=none]
+|===
+
+| .Dmin7 arpeggio in scale pattern 5
+image::C-fretboard-diagrams/D-min7-5.svg[Dmin7 arpeggio in scale pattern 5,pdfwidth={twelve-fret-width}]
+
+| .G7 arpeggio in scale pattern 5
+image::C-fretboard-diagrams/G7-5.svg[G7 arpeggio in scale pattern 5,pdfwidth={twelve-fret-width}]
+
+| .Cmaj7 arpeggio in scale pattern 5
+image::C-fretboard-diagrams/C-maj7-5.svg[Cmaj7 arpeggio in scale pattern 5,pdfwidth={twelve-fret-width}]
+
+| .Dmin7 arpeggio in scale pattern 6
+image::C-fretboard-diagrams/D-min7-6.svg[Dmin7 arpeggio in scale pattern 6,pdfwidth={twelve-fret-width}]
+
+| .G7 arpeggio in scale pattern 6
+image::C-fretboard-diagrams/G7-6.svg[G7 arpeggio in scale pattern 6,pdfwidth={twelve-fret-width}]
+
+| .Cmaj7 arpeggio in scale pattern 6
+image::C-fretboard-diagrams/C-maj7-6.svg[Cmaj7 arpeggio in scale pattern 6,pdfwidth={twelve-fret-width}]
+
+| .Dmin7 arpeggio in scale pattern 7
+image::C-fretboard-diagrams/D-min7-7.svg[Dmin7 arpeggio in scale pattern 7,pdfwidth={twelve-fret-width}]
+
+| .G7 arpeggio in scale pattern 7
+image::C-fretboard-diagrams/G7-7.svg[G7 arpeggio in scale pattern 7,pdfwidth={twelve-fret-width}]
+
+| .Cmaj7 arpeggio in scale pattern 7
+image::C-fretboard-diagrams/C-maj7-7.svg[Cmaj7 arpeggio in scale pattern 7,pdfwidth={twelve-fret-width}]
+
+| .Dmin7 arpeggio in scale pattern 2
+image::C-fretboard-diagrams/D-min7-2.svg[Dmin7 arpeggio in scale pattern 2,pdfwidth={twelve-fret-width}]
+
+| .G7 arpeggio in scale pattern 2
+image::C-fretboard-diagrams/G7-2.svg[G7 arpeggio in scale pattern 2,pdfwidth={twelve-fret-width}]
+
+| .Cmaj7 arpeggio in scale pattern 2
+image::C-fretboard-diagrams/C-maj7-2.svg[Cmaj7 arpeggio in scale pattern 2,pdfwidth={twelve-fret-width}]
+
+| .Dmin7 arpeggio in scale pattern 3
+image::C-fretboard-diagrams/D-min7-3.svg[Dmin7 arpeggio in scale pattern 3,pdfwidth={twelve-fret-width}]
+
+| .G7 arpeggio in scale pattern 3
+image::C-fretboard-diagrams/G7-3.svg[G7 arpeggio in scale pattern 3,pdfwidth={twelve-fret-width}]
+
+| .Cmaj7 arpeggio in scale pattern 3
+image::C-fretboard-diagrams/C-maj7-3.svg[Cmaj7 arpeggio in scale pattern 3,pdfwidth={twelve-fret-width}]
+
+|
+
+|===
+
+=== A minor C major Pentatonic Fretboard Diagrams
+
+The root note 'C' is highlighted in green. These patterns may be used for other keys by locating them with the C circle
+at the position of the root in the scale you are interested in.
+
+The scale positions are named by the major scale pattern it comes from.
+
+* The major root is green.
+* The minor root is black.
+* The "blue note" is blue. The blue note is not from the scale and is commonly used as a passing note.
+
+[cols="a", frame=none, grid=none]
+|===
+| .Am C major pentatonic pattern 5.
+image::C-fretboard-diagrams/AmCmajPent-5.svg[Am C major pentatonic pattern 5,pdfwidth={twelve-fret-width}]
+
+| .Am C major pentatonic pattern 6.
+image::C-fretboard-diagrams/AmCmajPent-6.svg[Am C major pentatonic pattern 6,pdfwidth={twelve-fret-width}]
+
+| .Am C major pentatonic pattern 7.
+image::C-fretboard-diagrams/AmCmajPent-7.svg[Am C major pentatonic pattern 7,pdfwidth={twelve-fret-width}]
+
+| .Am C major pentatonic pattern 2.
+image::C-fretboard-diagrams/AmCmajPent-2.svg[Am C major pentatonic pattern 2,pdfwidth={twelve-fret-width}]
+
+| .Am C major pentatonic pattern 3.
+image::C-fretboard-diagrams/AmCmajPent-3.svg[Am C major pentatonic pattern 3,pdfwidth={twelve-fret-width}]
+
+|
+
+|===
+
+=== Superimposed Pentatonic Patterns
+
+These charts have the major and minor pentatonic for key of C (c major and c minor) superimposed
+over each other.
+
+* [.green-label]#green# - notes in C major pentatonic only
+* blue  - notes in C major pentatonic only
+* [.black-label]#black# - notes in both C major and C minor pentatonic
+
+[cols="a", frame=none, grid=none]
+|===
+| .C major / C minor pentatonic super 5.
+image::C-fretboard-diagrams/CmajCminorSuper-5.svg[C major / C minor super 5,pdfwidth={twelve-fret-width}]
+|
+
+|===
+
+== References
+
+ifdef::backend-html5[]
+link:https://zeitbach.com/projects/fretboard-diagram-creator/[Fretboard Diagram Creator, title="Open Fretboard Diagram Creator project"] was used to create all fretboard diagrams.
+endif::[]
+
+ifdef::backend-pdf[]
+link:https://zeitbach.com/projects/fretboard-diagram-creator/[https://zeitbach.com/projects/fretboard-diagram-creator/] was used to create all fretboard diagrams.
+endif::[]

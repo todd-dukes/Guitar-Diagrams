@@ -1,0 +1,70 @@
+# Guitar-Diagrams session log
+
+## Repo
+- /home/tdukes/src/Guitar-Diagrams (git, origin https://github.com/todd-dukes/Guitar-Diagrams.git)
+- Branch/state at log time: dirty working tree, no commits made this session.
+
+## What this repo is
+- Guitar diagram/reference sheets built with AsciiDoc + SVG.
+- Two main content dirs:
+  - ChordDiagrams/: cowboy/barre/jazz chord sheets.
+  - C-fretboard-diagrams/: C-key fretboard refs (scale patterns, arpeggios, all notes).
+- Top-level guitar-diagrams.adoc added as book-style aggregate (doctype book, toc left, sectnums, Letter, default-with-font-fallbacks). MOST RECENT STATE: FLAT file — no includes; SVGs referenced via image:: with paths like ChordDiagrams/C-cowboy.svg, C-fretboard-diagrams/C-5.svg.
+- lesson-discussion.txt: personal teaching notes for two special-needs students (10 min each, weekly). User explicitly said not part of package. Added to .gitignore; keep local, do not include in docs/build.
+
+## Important non-package file
+- lesson-discussion.txt: personal teaching notes for two special-needs students (10 min each, weekly). User explicitly said not part of package. Added to .gitignore; keep local, do not include in docs/build.
+
+## Changes made this session (arc of this session's work)
+- EARLY: Fixed typos/wording in cowboy-chords.adoc (complicated), barre-chords.adoc (always, written), jazz-chords.adoc (3rd red, written, Bm7b5 labeling), c-fretboard-diagrams.adoc (degrees, arpeggio/arpeggios), pentatonic-fretboard-diagrams.adoc (Minor/Pentatonic).
+- EARLY: Chord accuracy: jazz Bm7#5 was mislabeled; changed to Bm7b5/half diminished/Bø to match existing ChordDiagrams/Bm7b5.svg. No Bm7#5 diagram exists.
+- EARLY: Removed duplicate Csus4 entry in 5th-string barre table (barre-chords.adoc).
+- EARLY: Fixed incomplete AsciiDoc table rows exposed by top-level build: cowboy-chords.adoc minor table, barre-chords.adoc 5th-string table, c-fretboard-diagrams.adoc arpeggio table.
+- EARLY: Added README.md (contents, build deps/commands, credit).
+- EARLY: Added top-level guitar-diagrams.adoc and Makefile support for top html/pdf.
+
+- LATER: Flat file rewrite: top-level guitar-diagrams.adoc is now FLAT (no includes), SVGs via image:: with paths (added missing ChordDiagrams/ prefixes for A/G/E/D/Dm/Em-cowboy; notes image -> ChordDiagrams/notes_on_5_and_6.svg). Fixed image paths; fixed incomplete-table-row errors (second lone | before |=== in Root on 6th/5th String and A Few Useful Shapes tables).
+- LATER: Makefile TOP_DEPS -> guitar-diagrams.adoc; README.md updated to flat-file description.
+- LATER: Removed unused adoc files: barre-chords.adoc, c-fretboard-diagrams.adoc, cowboy-chords.adoc, jazz-chords.adoc, pentatonic-fretboard-diagrams.adoc.
+- LATER: Black-circle fixes: Major Cowboy Chords (C/A/G/E/D-cowboy.svg) and Minor Cowboy Chords (Am/Dm/Em-cowboy.svg) black note text -> white.
+- LATER: Dmin7-5 recolor: C-fretboard-diagrams/D-min7-5.svg — F->red (3rd), A->black (5th), C->blue (7th), D->green (root); fills normalized; rebuilt clean (16 pages).
+- LATER: Applied same arpeggio recoloring to other arpeggios: Dmin7-*.svg, G7-*.svg, C-maj7-*.svg (root green / 3rd red / 5th black / 7th blue; 7ths blue).
+
+- LATER FIGURE FIXES (user-driven, via SVG edits + clean rebuild each time):
+  - Fmin-barre.svg: Ab (red 3rd) had red text on red circle (invisible) -> text fill white.
+  - Csus4-barre.svg: F -> blue (like Eb in Faug7-barre.svg).
+  - Fmin7-barre.svg: C -> white C on black circle (5th).
+  - Fsus4-barre.svg: A# -> Bb, colored blue.
+  - Cmaj7-barre.svg: B (7th) -> blue.
+  - Cmin7-barre.svg: A# -> Bb, blue (ii of Bb).
+  - Dsus4-alt.svg: G -> blue (sus4 tension -> blue bucket).
+  - C scale patterns (C-fretboard-diagrams/C-2/3/5/6/7.svg): root C was blue -> changed to green (incl. C-2 second C at f12-s1 white->green); guitar-diagrams.adoc prose updated "highlighted in blue" -> "highlighted in green".
+
+## Build system
+- asciidoctor installed; standalone asciidoctor-pdf executable is broken/missing in env. Working PDF command: `asciidoctor -r asciidoctor-pdf -b pdf -o guitar-diagrams.pdf guitar-diagrams.adoc`.
+- User fixed ChordDiagrams/Makefile PDF rule to that form; mirrored in C-fretboard-diagrams/Makefile and top-level Makefile.
+- Top-level Makefile: recurses into SUBDIRS, builds top guitar-diagrams.html/.pdf; clean removes top outputs. Subdir recursion maps non-clean goals to all (avoids top target leaking into subdir make).
+- `make clean && make` verified successful; generated guitar-diagrams.html/.pdf, ChordDiagrams/chords.*, C-fretboard-diagrams/*.html/*.pdf. Generated files gitignored.
+- CURRENT BUILD: `rm -f guitar-diagrams.html guitar-diagrams.pdf && make` -> exit 0, no errors/warnings; PDF via that command = 16 pages, title "Guitar Diagrams"; 62 images referenced.
+
+## Git/status notes
+- Dirty files at log time: .gitignore, C-fretboard-diagrams/*.svg, ChordDiagrams/*.svg, deleted Makefile/adoc files, Makefile, README.md, guitar-diagrams.adoc, session.log (untracked/modified as applicable).
+- User explicitly owns ChordDiagrams changes; be careful not to overwrite user intent. No commits made.
+
+## Current state (latest handoff)
+- Deliverable: flat top-level guitar-diagrams.adoc (no includes, image:: SVG refs) — final deliverable.
+- Build: clean, exit 0, no errors/warnings; PDF guitar-diagrams.pdf = 16 pages.
+- Figures: black circles white text; arpeggios recolored (Dmin7/G7/Cmaj7: root green / 3rd red / 5th black / 7th blue); sus4/7th tensions blue; Fmin-barre Ab visible (white text); Fmin7-barre C white-on-black; C scale patterns green roots.
+- Recent fixes this session all propagated through clean rebuild: Dsus4-alt G blue; C scale patterns green.
+
+- PATTERN-5 SCALE-SHAPE ADDITIONS (just completed, same recipe each time):
+  - D-min7-5.svg: added plain (uncolored, unnamed) circles from C-5.svg scale pattern into D-min7-5.svg so the Dmin7 arpeggio shows in the full C major scale pattern 5 shape. Added missing scale-only circles (f1-s3=E, f1-s4=B, f2-s0=G, f2-s5=G, f3-s2=B, f4-s1=E, f4-s3=G); existing colored arpeggio circles kept.
+  - G7-5.svg: added plain uncolored/un-named circles from C-5.svg for scale degrees not in the G7 arpeggio (A, E, C) at ids f1-s2, f1-s3, f2-s4, f4-s0, f4-s1, f4-s2, f4-s5; existing colored arpeggio circles kept.
+  - C-maj7-5.svg: added plain uncolored/un-named circles from C-5.svg for scale degrees not in the Cmaj7 arpeggio (D, F, A) at ids f1-s2, f2-s1, f2-s3, f4-s0, f4-s4, f4-s5, f5-s1; existing colored arpeggio circles kept.
+  - Recipe (for the others later, one image at a time): for a given `<chord>-<pattern>.svg`, find ids present in C-5.svg but not in the arpeggio file, and append plain circle <g> groups (white fill, black stroke, no note text) before the closing </g> of the notes group. Then clean rebuild.
+
+- REMAINING PATTERN-5 SCALE-SHAPE ADDITIONS (not yet done — same recipe):
+  - G7-6.svg, G7-7.svg, G7-2.svg, G7-3.svg
+  - C-maj7-2.svg, C-maj7-3.svg, C-maj7-6.svg, C-maj7-7.svg
+  - D-min7-2.svg, D-min7-3.svg, D-min7-6.svg, D-min7-7.svg
+  - AmCmajPent-2/3/5/6/7, CmajCminorSuper-5
